@@ -24,7 +24,7 @@ In my case is:[https://pixabay.com/images/search/basketball/](https://pixabay.co
 
 ## Run program
 ```
-cd Image-Scraping
+cd Image-Scraping/src
 python3.6 getImages.py
 ```
 Then you have to enter url of collection and number of pages you want to get:
