@@ -4,15 +4,15 @@ Python 3.6
 # Install require libraries
 ## Install chrome browser
 ```
-pip install chromium-browser
+pip3 install chromium-browser
 ```
 ## Install chrome driver
 ```
-pip install chromedriver-binary==77.0.3865.40.0
+pip3 install chromedriver-binary==77.0.3865.40.0
 ```
 ## Install selenium
 ```
-pip install -U selenium
+pip3 install -U selenium
 ```
 ## Clone program from github
 ```
